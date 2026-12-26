@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo El Chai Store</title>
+<meta name="description" content="Catálogo de perfumes originais (Lattafa, Calvin Klein, Rabanne e Dior) da El Chai Store, com foto, preço, notas olfativas e pedido direto pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#D9C3A0; --card:#F4EEDF; --ink:#16161A; --muted:#4F4538;
+  --gold:#C8964A; --gold-ink:#6B4710; --line:#BFA77F;
+  --display:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --body:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></symbol></svg>
+
+<style>
+.top{max-width:980px;margin:0 auto;padding:40px 20px 8px;text-align:center}
+.brand{font-family:var(--display);font-weight:700;font-size:clamp(40px,9vw,64px);line-height:1;letter-spacing:-.03em;margin:0}
+.brand{color:var(--ink)}
+.sub{color:var(--ink);font-weight:500;font-size:14px;letter-spacing:.28em;text-indent:.28em;margin:10px 0 0;text-transform:uppercase}
+.rule{width:64px;height:4px;background:#A8761E;margin:10px auto 20px;border:0}
+.lead{max-width:46ch;margin:0 auto;color:var(--muted);font-size:15px}
+</style>
+<header class="top">
+  <h1 class="brand">EL CHAI</h1>
+  <p class="sub">Store</p>
+  <hr class="rule">
+  <p class="lead">Produtos originais e com pronta entrega. Escolha o seu e peça direto pelo WhatsApp.</p>
+</header>
+
+<style>
+.filters{max-width:980px;margin:22px auto 0;padding:0 20px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.chip{font:500 13px/1 var(--body);padding:11px 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .15s,color .15s}
+.chip:hover{background:var(--line)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+</style>
+<style>
+.search{max-width:520px;margin:20px auto 0;padding:0 20px;position:relative}
+.search input{width:100%;font:400 15px/1.2 var(--body);letter-spacing:.01em;color:var(--ink);background:#FAF6EC;border:1px solid transparent;border-radius:16px;padding:16px 44px 16px 52px;box-shadow:0 1px 2px rgba(22,22,26,.06),0 8px 24px -10px rgba(22,22,26,.22);appearance:none;-webkit-appearance:none;transition:box-shadow .2s,border-color .2s}
+.search input::placeholder{color:#8A7B63;font-weight:300}
+.search input:focus,.search input:focus-visible{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(200,150,74,.22),0 8px 24px -10px rgba(22,22,26,.22)}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;height:18px;width:18px;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234F4538' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E") center/contain no-repeat}
+.search svg{position:absolute;left:38px;top:50%;width:20px;height:20px;transform:translateY(-50%);fill:none;stroke:var(--gold-ink);stroke-width:1.8;stroke-linecap:round;pointer-events:none}
+.vazio{max-width:520px;margin:28px auto 0;padding:0 20px;text-align:center;color:var(--muted);font-size:14px}
+.vazio[hidden]{display:none}
+.vazio a{color:#85580F;font-weight:700;text-underline-offset:3px}
+</style>
+<div class="search" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+  <input id="busca" type="search" placeholder="Buscar perfume, marca ou nota" aria-label="Buscar produto no catálogo" autocomplete="off" enterkeyhint="search">
+</div>
+<nav class="filters" aria-label="Filtrar perfumes">
+  <button class="chip" type="button" data-f="todos" aria-pressed="true">Todos</button>
+  <button class="chip" type="button" data-f="masculino" aria-pressed="false">Masculinos</button>
+  <button class="chip" type="button" data-f="feminino" aria-pressed="false">Femininos</button>
+  <button class="chip" type="button" data-f="unissex" aria-pressed="false">Unissex</button>
+</nav>
+
+<style>
+.grid{max-width:1080px;margin:26px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.item[hidden]{display:none}
+.pic{position:relative;aspect-ratio:1/1;background:#1b1b1b;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;top:12px;left:12px;background:var(--ink);color:var(--bg);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:999px}
+.tag.new{background:var(--gold);color:#111111}
+.info{padding:14px 14px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.kind{margin:0;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
+.name{margin:0;font-family:var(--display);font-weight:700;font-size:20px;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+.spec{margin:0;color:var(--muted);font-size:13px}
+.desc{margin:0;font-size:13px}
+.notes{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+.notes dt{font-weight:600;color:var(--gold-ink);white-space:nowrap}
+.notes dd{margin:0;color:var(--ink)}
+.buy{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:6px}
+.price{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.price small{font-size:14px;font-weight:500;margin-right:3px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:13px;padding:11px 16px;border-radius:999px;transition:background .15s,color .15s}
+.btn:hover{background:var(--gold);color:#111111}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+</style>
+<p class="vazio" id="vazio" role="status" hidden>Não encontramos esse produto no catálogo. <a id="zap2" href="#" target="_blank" rel="noopener">Pergunte pelo WhatsApp</a>, talvez a gente consiga para você.</p>
+<main class="grid" id="lista">
+
+  <article class="item" data-g="masculino">
+    <div class="pic"><img src="img/asad-elixir.jpg" alt="Frasco preto do perfume Asad Elixir da Lattafa sobre mármore escuro" width="736" height="891" loading="lazy" style="object-position:50% 50%"><span class="tag">Masculino</span></div>
+    <div class="info">
+      <p class="kind">Oriental amadeirado</p>
+      <h2 class="name">Asad Elixir</h2>
+      <p class="spec">Lattafa · Eau de Parfum · 100 ml</p>
+      <p class="desc">Perfume intenso e marcante, pensado para a noite e para ocasiões especiais. Abre especiado e termina quente e resinoso.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Pimenta rosa, açafrão e toranja</dd><dt>Coração</dt><dd>Tabaco, cedro e baunilha</dd><dt>Fundo</dt><dd>Patchouli, olíbano, âmbar claro e cashmeran</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>310,00</span><a class="btn" data-p="Asad Elixir 100ml" data-v="310,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/yara-candy.jpg" alt="Frasco rosa e dourado do perfume Yara Candy da Lattafa ao lado de balas e flor branca" width="736" height="1104" loading="lazy" style="object-position:50% 58%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Floral frutado gourmand</p>
+      <h2 class="name">Yara Candy</h2>
+      <p class="spec">Lattafa · Eau de Parfum · 100 ml</p>
+      <p class="desc">Doce, fresco e divertido, com perfume de bala de morango e um fundo cremoso de baunilha.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Mandarina verde e groselha-preta</dd><dt>Coração</dt><dd>Bala efervescente de morango e gardênia</dd><dt>Fundo</dt><dd>Sândalo, baunilha, almíscar e âmbar</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>240,00</span><a class="btn" data-p="Yara Candy 100ml" data-v="240,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="masculino">
+    <div class="pic"><img src="img/asad-polar.jpg" alt="Frasco branco e prata do perfume Asad Polar da Lattafa em meio a neve e montanhas" width="735" height="674" loading="lazy" style="object-position:50% 50%"><span class="tag new">Lançamento</span></div>
+    <div class="info">
+      <p class="kind">Fresco aromático</p>
+      <h2 class="name">Asad Polar</h2>
+      <p class="spec">Lattafa · Eau de Parfum · 100 ml</p>
+      <p class="desc">Nova versão da linha Asad, inspirada no ar de montanhas geladas. Mais fresca e leve que as outras, com lavanda e abacaxi gelado.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Bergamota, cardamomo e pimenta-preta</dd><dt>Coração</dt><dd>Lavanda, abacaxi e íris</dd><dt>Fundo</dt><dd>Patchouli, âmbar, baunilha e madeira seca</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>370,00</span><a class="btn" data-p="Asad Polar 100ml" data-v="370,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/yara.jpg" alt="Frasco rosa claro e dourado do perfume Yara da Lattafa cercado de morangos, flores e baunilha" width="500" height="500" loading="lazy" style="object-position:50% 50%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Oriental baunilhado floral</p>
+      <h2 class="name">Yara</h2>
+      <p class="spec">Lattafa · Eau de Parfum · 100 ml</p>
+      <p class="desc">Feminino, doce e delicado, com flores, frutas tropicais e uma base cremosa de baunilha.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Orquídea, heliotrópio e tangerina</dd><dt>Coração</dt><dd>Acorde gourmand e frutas tropicais</dd><dt>Fundo</dt><dd>Baunilha, almíscar e sândalo</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>250,00</span><a class="btn" data-p="Yara 100ml" data-v="250,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/yara-candy-oleo.jpg" alt="Caixa e frasco rosa-pink com detalhes dourados do óleo perfumado Yara Candy da Lattafa, ao lado de orquídeas brancas" width="500" height="500" loading="lazy" style="object-position:50% 50%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Floral frutado gourmand</p>
+      <h2 class="name">Yara Candy Óleo Concentrado</h2>
+      <p class="spec">Lattafa · Óleo perfumado · 20 ml</p>
+      <p class="desc">Versão em óleo concentrado, sem álcool, em frasco roll-on de 20 ml. Doce e frutada, fácil de levar na bolsa.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Mandarina verde e groselha-preta</dd><dt>Coração</dt><dd>Bala efervescente de morango e gardênia</dd><dt>Fundo</dt><dd>Sândalo, baunilha, almíscar e âmbar</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>140,00</span><a class="btn" data-p="Yara Candy Óleo Concentrado 20ml" data-v="140,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="unissex">
+    <div class="pic"><img src="img/ck-be.jpg" alt="Frasco preto fosco do perfume CK Be da Calvin Klein sobre bancada de mármore escuro" width="736" height="736" loading="lazy" style="object-position:50% 50%"><span class="tag">Unissex</span></div>
+    <div class="info">
+      <p class="kind">Fresco, cítrico e almiscarado</p>
+      <h2 class="name">CK Be</h2>
+      <p class="spec">Calvin Klein · Eau de Toilette · 100 ml</p>
+      <p class="desc">Clássico unissex da Calvin Klein, leve e refrescante, para usar no dia a dia.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Bergamota, lavanda, hortelã e tangerina</dd><dt>Coração</dt><dd>Magnólia, jasmim e pêssego</dd><dt>Fundo</dt><dd>Sândalo, âmbar e almíscar</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>240,00</span><a class="btn" data-p="CK Be 100ml" data-v="240,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/ck-in2u.jpg" alt="Frasco branco com logotipo ck dourado e caixa dourada do perfume CK IN2U da Calvin Klein" width="736" height="981" loading="lazy" style="object-position:50% 60%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Oriental floral</p>
+      <h2 class="name">CK IN2U Her</h2>
+      <p class="spec">Calvin Klein · Eau de Toilette · 100 ml</p>
+      <p class="desc">Feminino jovem e alegre da Calvin Klein, criado para a mulher antenada e dinâmica.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Toranja rosa, bergamota e folhas de groselha</dd><dt>Fundo</dt><dd>Cedro vermelho, baunilha e âmbar</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>250,00</span><a class="btn" data-p="CK IN2U Her 100ml" data-v="250,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/eclaire.jpg" alt="Frasco rosé com detalhes dourados do perfume Eclaire da Lattafa sobre tecido de cetim dourado" width="736" height="920" loading="lazy" style="object-position:50% 50%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Floral frutado gourmand</p>
+      <h2 class="name">Eclaire</h2>
+      <p class="spec">Lattafa · Eau de Parfum · 100 ml</p>
+      <p class="desc">Doce e cremoso, inspirado na confeitaria: abre com caramelo e leite e termina em baunilha e praliné.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Leite, açúcar e caramelo</dd><dt>Coração</dt><dd>Flores brancas e mel</dd><dt>Fundo</dt><dd>Baunilha, praliné e almíscar</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>330,00</span><a class="btn" data-p="Eclaire 100ml" data-v="330,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="masculino">
+    <div class="pic"><img src="img/one-million.jpg" alt="Frasco dourado em formato de barra de ouro com a inscrição 1 Million, sobre fundo verde" width="736" height="1075" loading="lazy" style="object-position:50% 50%"><span class="tag">Masculino</span></div>
+    <div class="info">
+      <p class="kind">Amadeirado especiado</p>
+      <h2 class="name">1 Million</h2>
+      <p class="spec">Rabanne · 100 ml</p>
+      <p class="desc">Clássico masculino em frasco de barra de ouro. Abre fresco com tangerina e hortelã e fecha quente, com couro e âmbar.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Tangerina vermelha, toranja e hortelã</dd><dt>Coração</dt><dd>Rosa e canela</dd><dt>Fundo</dt><dd>Couro e âmbar</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>540,00</span><a class="btn" data-p="1 Million 100ml" data-v="540,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="unissex">
+    <div class="pic"><img src="img/khanjar.jpg" alt="Frasco prateado em formato de punhal sobre suporte transparente, do perfume Khanjar da linha Niche Emarati da Lattafa" width="733" height="1100" loading="lazy" style="object-position:50% 38%"><span class="tag">Unissex</span></div>
+    <div class="info">
+      <p class="kind">Oriental especiado</p>
+      <h2 class="name">Khanjar</h2>
+      <p class="spec">Lattafa Niche Emarati · Eau de Parfum · 85 ml</p>
+      <p class="desc">Perfume intenso em frasco que imita um punhal árabe, pensado para a noite e para ocasiões especiais.</p>
+      <dl class="notes"><dt>Notas</dt><dd>Especiarias e almíscar</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>450,00</span><a class="btn" data-p="Khanjar 85ml" data-v="450,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/durrat-al-aroos.jpg" alt="Frasco cilíndrico com rótulo cobre e borla preta do perfume Durrat Al Aroos da Al Wataniah, com flores brancas e açafrão" width="736" height="920" loading="lazy" style="object-position:50% 50%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Oriental almiscarado</p>
+      <h2 class="name">Durrat Al Aroos</h2>
+      <p class="spec">Al Wataniah · Eau de Parfum · 100 ml</p>
+      <p class="desc">Feminino árabe, quente e envolvente, com baunilha, cardamomo e açafrão.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Almíscar branco e óleo de cipriol</dd><dt>Coração</dt><dd>Baunilha, cardamomo e açafrão</dd><dt>Fundo</dt><dd>Cumaru e madeira guaiac</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>220,00</span><a class="btn" data-p="Durrat Al Aroos 100ml" data-v="220,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="masculino">
+    <div class="pic"><img src="img/silver-scent.jpg" alt="Caixa e frasco pretos do perfume Silver Scent da Jacques Bogart sobre fundo azul" width="736" height="1075" loading="lazy" style="object-position:50% 50%"><span class="tag">Masculino</span></div>
+    <div class="info">
+      <p class="kind">Aromático amadeirado</p>
+      <h2 class="name">Silver Scent</h2>
+      <p class="spec">Jacques Bogart · Eau de Toilette · 100 ml</p>
+      <p class="desc">Fresco e quente ao mesmo tempo: abre cítrico, passa por ervas e especiarias e termina amadeirado.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Flor de laranjeira e limão</dd><dt>Coração</dt><dd>Lavanda, gerânio, alecrim e cardamomo</dd><dt>Fundo</dt><dd>Fava tonka, vetiver e madeira de teca</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>280,00</span><a class="btn" data-p="Silver Scent 100ml" data-v="280,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/sakeena.jpg" alt="Caixa vinho com detalhes dourados aberta mostrando o frasco do perfume Sakeena da Lattafa" width="736" height="981" loading="lazy" style="object-position:50% 45%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Floral frutado gourmand</p>
+      <h2 class="name">Sakeena</h2>
+      <p class="spec">Lattafa · Eau de Parfum · 100 ml</p>
+      <p class="desc">Doce e fresco ao mesmo tempo, com flores, frutas vermelhas e um fundo cremoso de baunilha e praliné.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Tangerina, ozônio e flor de maracujá</dd><dt>Coração</dt><dd>Flor de laranjeira, rosa, sal marinho e framboesa</dd><dt>Fundo</dt><dd>Almíscar, baunilha, praliné e íris</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>310,00</span><a class="btn" data-p="Sakeena 100ml" data-v="310,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/jouri.jpg" alt="Caixa rosa aberta com flores mostrando o frasco rosa com detalhes dourados do perfume Jouri da Lattafa" width="800" height="600" loading="lazy" style="object-position:50% 50%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Floral frutado</p>
+      <h2 class="name">Jouri</h2>
+      <p class="spec">Lattafa · Eau de Parfum · 100 ml</p>
+      <p class="desc">Floral e frutado, romântico e luminoso, com fundo doce de baunilha.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Laranja, cereja e pitaia</dd><dt>Coração</dt><dd>Peônia, frangipani, framboesa e lírio-d'água</dd><dt>Fundo</dt><dd>Patchouli, baunilha e fava tonka</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>420,00</span><a class="btn" data-p="Jouri 100ml" data-v="420,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/sabah-al-ward.jpg" alt="Frasco roxo com tampa de cristal do perfume Sabah Al Ward da Al Wataniah em cenário de veludo roxo com marshmallows" width="736" height="918" loading="lazy" style="object-position:50% 55%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Oriental floral</p>
+      <h2 class="name">Sabah Al Ward Delilah</h2>
+      <p class="spec">Al Wataniah · Eau de Parfum · 100 ml</p>
+      <p class="desc">Doce e envolvente, com abertura de tangerina e pimenta-rosa e fundo quente de baunilha.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Pimenta-rosa e tangerina</dd><dt>Coração</dt><dd>Cacau e flor de laranjeira</dd><dt>Fundo</dt><dd>Baunilha, fava tonka e patchouli</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>190,00</span><a class="btn" data-p="Sabah Al Ward Delilah 100ml" data-v="190,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/ameerati.jpg" alt="Frasco dourado com tampa em formato de asa do perfume Ameerati da Al Wataniah sobre mármore, com joias douradas" width="736" height="995" loading="lazy" style="object-position:50% 50%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Aromático especiado</p>
+      <h2 class="name">Ameerati</h2>
+      <p class="spec">Al Wataniah · Eau de Parfum · 100 ml</p>
+      <p class="desc">Fresco e aromático, com cítricos e almíscar na abertura e um fundo especiado e atalcado.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Cítricos, notas verdes e almíscar</dd><dt>Coração</dt><dd>Notas amadeiradas e herbais</dd><dt>Fundo</dt><dd>Notas especiadas e atalcadas</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>200,00</span><a class="btn" data-p="Ameerati 100ml" data-v="200,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/yara-moi.jpg" alt="Caixa e frasco brancos com detalhes dourados do perfume Yara Moi da Lattafa" width="736" height="981" loading="lazy" style="object-position:50% 55%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Floral gourmand</p>
+      <h2 class="name">Yara Moi</h2>
+      <p class="spec">Lattafa · Eau de Parfum · 100 ml</p>
+      <p class="desc">A versão branca da linha Yara: frutada, floral e cremosa, com caramelo no coração.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Pêssego e jasmim</dd><dt>Coração</dt><dd>Caramelo e âmbar</dd><dt>Fundo</dt><dd>Patchouli e sândalo</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>240,00</span><a class="btn" data-p="Yara Moi 100ml" data-v="240,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="masculino">
+    <div class="pic"><img src="img/sauvage.jpg" alt="Frasco azul-escuro do perfume Sauvage Eau de Parfum da Dior deitado dentro de uma caixa escura" width="720" height="720" loading="lazy" style="object-position:50% 50%"><span class="tag">Masculino</span></div>
+    <div class="info">
+      <p class="kind">Oriental fougère</p>
+      <h2 class="name">Sauvage</h2>
+      <p class="spec">Dior · Eau de Parfum · 100 ml</p>
+      <p class="desc">Clássico masculino da Dior, fresco e marcante, com um toque quente de baunilha e anis-estrelado.</p>
+      <dl class="notes"><dt>Notas</dt><dd>Lavanda, bergamota, pimenta, baunilha e anis-estrelado</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>1.040,00</span><a class="btn" data-p="Dior Sauvage Eau de Parfum 100ml" data-v="1.040,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+  <article class="item" data-g="feminino">
+    <div class="pic"><img src="img/emaan.jpg" alt="Caixa azul-royal com detalhes dourados aberta mostrando o frasco do perfume Emaan da Lattafa" width="736" height="736" loading="lazy" style="object-position:50% 50%"><span class="tag">Feminino</span></div>
+    <div class="info">
+      <p class="kind">Floral amadeirado</p>
+      <h2 class="name">Emaan</h2>
+      <p class="spec">Lattafa · Eau de Parfum · 100 ml</p>
+      <p class="desc">Floral e elegante, com um toque cítrico na abertura e fundo amadeirado e almiscarado.</p>
+      <dl class="notes"><dt>Topo</dt><dd>Bergamota, cassis e toranja</dd><dt>Coração</dt><dd>Rosa, jasmim e flor de laranjeira</dd><dt>Fundo</dt><dd>Patchouli, âmbar e almíscar branco</dd></dl>
+      <div class="buy"><span class="price"><small>R$</small>270,00</span><a class="btn" data-p="Emaan 100ml" data-v="270,00" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Pedir no WhatsApp</a></div>
+    </div>
+  </article>
+
+</main>
+
+<style>
+.foot{max-width:980px;margin:34px auto 0;padding:26px 20px 56px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:13px}
+.foot strong{display:block;color:var(--ink);font-family:var(--display);font-size:16px;margin-bottom:6px}
+.foot a{color:#85580F;font-weight:700;text-underline-offset:3px}
+</style>
+<footer class="foot">
+  <strong>El Chai Store</strong>
+  <p style="margin:0 0 4px">Atendimento pelo WhatsApp: <a id="zap" href="#" target="_blank" rel="noopener">(17) 99173-4391</a></p>
+  <p style="margin:0 0 4px">Instagram: <a href="https://www.instagram.com/elchaistore/" target="_blank" rel="noopener">@elchaistore</a></p>
+  <p style="margin:0 0 4px">Pagamento em Pix, cartão ou dinheiro.</p>
+  <p style="margin:0">Preços e disponibilidade são confirmados na conversa.</p>
+</footer>
+
+<script>
+(function(){
+  var NUM='5517991734391';
+  function link(msg){return 'https://wa.me/'+NUM+'?text='+encodeURIComponent(msg);}
+  document.querySelectorAll('a.btn').forEach(function(a){
+    a.href=link('Olá! Vi o catálogo da El Chai Store e quero o perfume '+a.dataset.p+' (R$ '+a.dataset.v+'). Ainda está disponível?');
+  });
+  document.getElementById('zap').href=link('Olá! Vi o catálogo da El Chai Store.');
+  var chips=document.querySelectorAll('.chip'),items=document.querySelectorAll('.item');
+  var box=document.getElementById('busca'),vazio=document.getElementById('vazio'),filtro='todos';
+  function norm(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+  items.forEach(function(i){
+    var t=[];
+    i.querySelectorAll('.name,.kind,.spec,.desc,.notes,.tag').forEach(function(e){t.push(e.textContent);});
+    t.push(i.dataset.g);
+    i._txt=norm(t.join(' '));
+  });
+  function aplicar(){
+    var q=norm(box.value).split(/\s+/).filter(Boolean),n=0;
+    items.forEach(function(i){
+      var ok=(filtro==='todos'||i.dataset.g===filtro)&&q.every(function(w){return i._txt.indexOf(w)>-1;});
+      i.hidden=!ok;if(ok)n++;
+    });
+    vazio.hidden=n>0;
+    if(!n){document.getElementById('zap2').href=link('Olá! Vi o catálogo da El Chai Store e estou procurando: '+box.value.trim());}
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});
+      filtro=c.dataset.f;aplicar();
+    });
+  });
+  box.addEventListener('input',aplicar);
+  box.addEventListener('keydown',function(e){if(e.key==='Enter'){box.blur();}});
+})();
+</script>
+</body>
+</html>
